@@ -1,0 +1,5 @@
+txn_id,gap_type,gap_detail,amount,settled_amount,txn_timestamp,settlement_date
+TXN010,next_month_settlement,Txn month: 2024-01 | Settlement month: 2024-02,430.0,430.0,2024-01-31 23:45:00,2024-02-02
+TXN009,rounding_difference,Txn amount: 60.0 | Settled: 60.01 | Diff: 0.01,60.0,60.01,2024-01-27 12:00:00,2024-01-28
+TXN003,duplicate_settlement,2 settlement entries found for same txn_id,,1000.0,,2024-01-13
+TXN_REF_999,orphan_refund,Settlement has no matching transaction. Settled amount: -150.0,,-150.0,,2024-01-29
